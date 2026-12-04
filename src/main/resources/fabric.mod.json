@@ -1,0 +1,42 @@
+
+{
+	"schemaVersion": 1,
+	"id": "intelligentvillagers",
+	"version": "${version}",
+	"name": "Intelligent Villagers AI",
+	"description": "A Minecraft mod that introduces intelligent villagers with memory, learning, professions and autonomous jobs.",
+	"authors": [
+		"Intelligent Villagers AI Team"
+	],
+	"contact": {
+		"homepage": "",
+		"sources": ""
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/intelligentvillagers/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.intelligentvillagers.IntelligentVillagers"
+		],
+		"client": [
+			"com.intelligentvillagers.client.IntelligentvillagersClient"
+		],
+		"fabric-datagen": [
+			"com.intelligentvillagers.client.IntelligentvillagersDataGenerator"
+		]
+	},
+	"mixins": [
+		"intelligentvillagers.mixins.json",
+		{
+			"config": "intelligentvillagers.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
