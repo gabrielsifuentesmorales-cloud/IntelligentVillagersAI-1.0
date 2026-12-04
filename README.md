@@ -1,9 +1,12 @@
-# intelligentvillagers
+ Intelligent Villagers AI
 
-## Setup
+Mod de Minecraft con aldeanos inteligentes, memoria y aprendizaje autónomo.
 
-For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
+Universidad Tecnológica de Santa Catarina UTSC
+Grupo:7.º A.
+Asignatura:Fundamentos de Inteligencia Artificial.
+Versión:1.0.0.
 
-## License
-
-This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
+Integrantes del equipo
+- Gabriel Sifuentes Morales.
+- Andriy Lionel Escalona Garcia.
